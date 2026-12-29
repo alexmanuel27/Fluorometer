@@ -1,4 +1,8 @@
-# Daniela: entrega actual del modelo lineal 90°/680 nm
+# Guía de calibración para Daniela
+
+**Predicción en extractos · 6 de diciembre de 2026.** Alex fija la detección a 90° y 680 nm. Se resta el blanco de etanol de la sesión a cada lectura y se ajusta la curva con los 20 patrones de 0,15 a 3,00 µg/mL, excluyendo el punto (0, 0). En la [comparación de los ajustes cuadráticos](revision_cuadratica_680/calibracion_680_daniela.pdf), el método de Daniela ajusta señal frente a concentración y despeja la concentración en la rama creciente. Su RMSE a 90° es 0,0883 µg/mL al dejar fuera un patrón cada vez.
+
+## Entrega lineal del 20 de noviembre
 
 **Actualizado el 20 de noviembre de 2026. Alex elige 90°, 680 nm y el modelo lineal global con intercepto libre.** Esta entrega sustituye la recomendación anterior del cuadrático para el material actual del paper. AO es el único cultivo activo; CV y los análisis de octubre quedan como antecedentes.
 
